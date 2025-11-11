@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'Lalezar';
+  src: url('../fonts/Lalezar.ttf') format('truetype');
+  font-style: normal;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* code css here*/
