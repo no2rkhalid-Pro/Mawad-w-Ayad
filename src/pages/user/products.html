@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/fontawesome/all.min.css" />
+    <link href="../../../dist/css/output.css" rel="stylesheet" />
+    <link href="../../css/custom.css" rel="stylesheet" />
+    <title>منتجات البلاط والسيراميك</title>
+  </head>
+  <body>
+      <nav
+        class="w-full flex items-center h-[10vh] lg:h-[15vh] 2xl:h-[20vh] p-4 mx-auto bg-gradient-to-b from-[#EED891] via-[#EED891] to-[#FFFFFF] fixed top-0 z-50"
+      >
+        <div class="contain flex justify-between items-center">
+          <img
+            id="logo"
+            src="../../public/Logo.png"
+            alt=""
+            class="w-[30%] sm:w-[20%] lg:w-[10%] h-[9vh] md:h-[10vh] lg:h-[11vh]"
+          />
+          <ul class="hidden justify-center items-center gap-4 w-[75%] lg:flex" id="linksMenu">
+            <li>
+              <a href="home.html" class="font-lalezar text-base text-darkRed"
+                >الرئيسية</a
+              >
+            </li>
+            <li><a href="AboutUs.html" class="link">من نحن</a></li>
+            <li><a href="shopsSections.html" class="link">المحلات</a></li>
+            <li><a href="craftsSections.html" class="link">المهنيين</a></li>
+            <li><a href="productsSections.html" class="link">المنتجات</a></li>
+            <li><a href="ServicesDisplay.html" class="link">الخدمات</a></li>
+            <li><a href="MarkingsDisplay.html" class="link">العروض</a></li>
+            <li><a href="ContactUs.html" class="link">تواصل معنا</a></li>
+            <li><a href="login.html" class="link">تسجيل الدخول</a></li>
+            <li><a href="signup.html" class="btn">إنشاء الحساب</a></li>
+          </ul>
+          <ul class="hidden items-center justify-end gap-7 w-[10%] lg:flex" id="iconMenu">
+            <li>
+              <a
+                href=""
+                class="text-lightBrownTextColor text-lg hover:text-darkRed"
+                ><i class="fa-solid fa-search"></i
+              ></a>
+            </li>
+            <li>
+              <a
+                href=""
+                class="text-lightBrownTextColor text-lg hover:text-darkRed"
+                ><i class="fa-solid fa-cart-arrow-down"></i
+              ></a>
+            </li>
+          </ul>
+          <div class="flex items-center gap-3 lg:hidden">
+            <i
+              class="fa-solid fa-cart-arrow-down text-darkRed text-2xl py-1 cursor-pointer"
+            ></i>
+            <i
+              class="fa-solid fa-search text-darkRed text-2xl py-1 cursor-pointer"
+            ></i>
+            <i
+              class="fa-solid fa-bars text-darkRed text-2xl pr-4 py-1 border-r border-darkRed"
+            ></i>
+          </div>
+        </div>
+      </nav>
+
+
+    <!-- Bread crumb -->
+    <div class="links mt-[12vh] lg:mt-[17vh] 2xl:mt-[22vh] mb-4">
+      <div class="contain flex justify-between items-center">
+        <ol class="list-none p-0 inline-flex">
+          <li class="flex items-center">
+            <a
+              href="#"
+              class="font-arial pb-1 text-darkRed border-b border-darkRed w-fit"
+              >الرئيسية</a
+            >
+            <i class="fa-solid fa-angle-left text-lightBrownTextColor px-2"></i>
+          </li>
+          <li class="text-lightBrownTextColor font-arial">عروض تسويقية</li>
+        </ol>
+        <a href="" class="text-darkRed text-3xl"
+          ><i class="fa-solid fa-angle-left"></i
+        ></a>
+      </div>
+    </div>
+
+    <!--Header -->
+    <div
+      class="section header relative my-10 flex justify-center flex-col items-center max-w-[90vw] mx-auto"
+    >
+      <div class="header-box relative w-fit">
+        <h1
+          class="text-brownTextColor font-lalezar text-3xl pb-5 w-fit relative before:absolute before:w-full before:h-1.5 before:bottom-0 before:bg-darkRed before:rounded-[100%]"
+        >
+          منتجات البلاط والسيراميك
+        </h1>
+        <div class="relative circles">
+          <span
+            class="z-20 w-5 h-5 rounded-full bg-darkPeige shadow-2xl absolute -bottom-2 left-2/4 -translate-x-[80%]"
+          ></span>
+          <span
+            class="z-20 w-5 h-5 rounded-full bg-darkPeige shadow-2xl absolute -bottom-2 right-2/4 translate-x-[80%] border border-darkPeige"
+          ></span>
+          <span
+            class="z-10 w-5 h-5 rounded-full bg-darkRed shadow-2xl absolute bottom-0 left-2/4 -translate-x-2/4"
+          ></span>          
+        </div>
+      </div>
+      <p
+        class="my-2 relative py-5 after:absolute after:w-10/12 after:h-0.5 after:rounded-full after:bottom-0 after:left-2/4 after:-translate-x-2/4 after:bg-brownTextColor w-72 text-center font-arialRounded text-brownTextColor font-bold text-lg"
+      >
+        كل منتجات البلاط والسيراميك بمختلف أنواعها وأحجامها من مختلف المحلات
+      </p>
+    </div>
+
+    <!-- Lines -->
+    <div class="w-full mt-16 relative h-12 line">
+      <!-- الخط للشاشات الصغيرة  -->
+      <svg viewBox="0 0 120 12" class="w-full block md:hidden">
+        <path
+          d="M0 6 L10 0 L20 6 L30 0 L40 6 L50 0 L60 6 L70 0 L80 6 L90 0 L100 6 L110 0 L120 6"
+          stroke="#EED891"
+          stroke-width="0.2"
+          fill="none"
+        />
+      </svg>
+
+      <svg viewBox="0 0 120 12" class="w-full absolute top-3 block md:hidden">
+        <path
+          d="M0 6 L10 0 L20 6 L30 0 L40 6 L50 0 L60 6 L70 0 L80 6 L90 0 L100 6 L110 0 L120 6"
+          stroke="#EED891"
+          stroke-width="0.2"
+          fill="none"
+        />
+      </svg>
+
+      <!--  الخط للشاشات الكبيرة والمتوسطة-->
+      <svg viewBox="0 0 240 12" class="w-full hidden md:block">
+        <path
+          d="M0 6 L10 0 L20 6 L30 0 L40 6 L50 0 L60 6 L70 0 L80 6 L90 0 L100 6 L110 0 L120 6 L130 0 L140 6 L150 0 L160 6 L170 0 L180 6 L190 0 L200 6 L210 0 L220 6 L230 0 L240 6"
+          stroke="#EED891"
+          stroke-width="0.15"
+          fill="none"
+        />
+      </svg>
+
+      <svg viewBox="0 0 240 12" class="w-full absolute top-3 hidden md:block">
+        <path
+          d="M0 6 L10 0 L20 6 L30 0 L40 6 L50 0 L60 6 L70 0 L80 6 L90 0 L100 6 L110 0 L120 6 L130 0 L140 6 L150 0 L160 6 L170 0 L180 6 L190 0 L200 6 L210 0 L220 6 L230 0 L240 6"
+          stroke="#EED891"
+          stroke-width="0.15"
+          fill="none"
+        />
+      </svg>
+    </div>
+    
+    <!-- Cards -->
+    <div class="my-28">
+      <div
+        class="contain flex justify-center md:justify-between items-center gap-5 flex-wrap cards"
+      >
+        <div class="card-service card">
+          <div class="flex justify-between items-center">
+            <div class="content-Market w-[55%]">
+              <a href="ProductDetails.html"
+                ><h3
+                  class="text-brownTextColor font-lalezar mx-auto text-xl pb-3.5 mb-5 w-fit border-b border-brownTextColor"
+                >
+                  منتج 1
+                </h3></a
+              >
+              <p
+                class="line-clamp-2 font-arial mb-5 text-lightBrownTextColor text-base"
+              >
+                لا يمكن إنشاء أي شيء إلا بوجود منتج كهدا لدلك لا تضيعوا الفرص
+              </p>
+            </div>
+            <div class="w-2/5 h-24 rounded-lg shadow-xl overflow-hidden">
+              <img src="../../public/product.jpg" alt="" />
+            </div>
+          </div>
+          <div
+            class="flex justify-between items-center border-t border-brownTextColor"
+          >
+            <div
+              class="flex justify-start items-center w-2/4 border-l py-1.5 border-brownTextColor gap-2"
+            >
+            <p
+                  class="font-arialRounded font-bold text-lightBrownTextColor text-sm"
+                >
+                  3000 ريال يمني
+                </p>
+            </div>
+            <div class="flex justify-end items-center">
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <span class="text-yellowColor font-bold mr-1">(25)</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-service card">
+          <div class="flex justify-between items-center">
+            <div class="content-Market w-[55%]">
+              <a href=""
+                ><h3
+                  class="text-brownTextColor font-lalezar mx-auto text-xl pb-3.5 mb-5 w-fit border-b border-brownTextColor"
+                >
+                  منتج 1
+                </h3></a
+              >
+              <p
+                class="line-clamp-2 font-arial mb-5 text-lightBrownTextColor text-base"
+              >
+                لا يمكن إنشاء أي شيء إلا بوجود منتج كهدا لدلك لا تضيعوا الفرص
+              </p>
+            </div>
+            <div class="w-2/5 h-24 rounded-lg shadow-xl overflow-hidden">
+              <img src="../../public/product.jpg" alt="" />
+            </div>
+          </div>
+          <div
+            class="flex justify-between items-center border-t border-brownTextColor"
+          >
+            <div
+              class="flex justify-start items-center w-2/4 border-l py-1.5 border-brownTextColor gap-2"
+            >
+            <p
+                  class="font-arialRounded font-bold text-lightBrownTextColor text-sm"
+                >
+                  3000 ريال يمني
+                </p>
+            </div>
+            <div class="flex justify-end items-center">
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <span class="text-yellowColor font-bold mr-1">(25)</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-service card">
+          <div class="flex justify-between items-center">
+            <div class="content-Market w-[55%]">
+              <a href=""
+                ><h3
+                  class="text-brownTextColor font-lalezar mx-auto text-xl pb-3.5 mb-5 w-fit border-b border-brownTextColor"
+                >
+                  منتج 1
+                </h3></a
+              >
+              <p
+                class="line-clamp-2 font-arial mb-5 text-lightBrownTextColor text-base"
+              >
+                لا يمكن إنشاء أي شيء إلا بوجود منتج كهدا لدلك لا تضيعوا الفرص
+              </p>
+            </div>
+            <div class="w-2/5 h-24 rounded-lg shadow-xl overflow-hidden">
+              <img src="../../public/product.jpg" alt="" />
+            </div>
+          </div>
+          <div
+            class="flex justify-between items-center border-t border-brownTextColor"
+          >
+            <div
+              class="flex justify-start items-center w-2/4 border-l py-1.5 border-brownTextColor gap-2"
+            >
+            <p
+                  class="font-arialRounded font-bold text-lightBrownTextColor text-sm"
+                >
+                  3000 ريال يمني
+                </p>
+            </div>
+            <div class="flex justify-end items-center">
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <span class="text-yellowColor font-bold mr-1">(25)</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-service card">
+          <div class="flex justify-between items-center">
+            <div class="content-Market w-[55%]">
+              <a href=""
+                ><h3
+                  class="text-brownTextColor font-lalezar mx-auto text-xl pb-3.5 mb-5 w-fit border-b border-brownTextColor"
+                >
+                  منتج 1
+                </h3></a
+              >
+              <p
+                class="line-clamp-2 font-arial mb-5 text-lightBrownTextColor text-base"
+              >
+                لا يمكن إنشاء أي شيء إلا بوجود منتج كهدا لدلك لا تضيعوا الفرص
+              </p>
+            </div>
+            <div class="w-2/5 h-24 rounded-lg shadow-xl overflow-hidden">
+              <img src="../../public/product.jpg" alt="" />
+            </div>
+          </div>
+          <div
+            class="flex justify-between items-center border-t border-brownTextColor"
+          >
+            <div
+              class="flex justify-start items-center w-2/4 border-l py-1.5 border-brownTextColor gap-2"
+            >
+            <p
+                  class="font-arialRounded font-bold text-lightBrownTextColor text-sm"
+                >
+                  3000 ريال يمني
+                </p>
+            </div>
+            <div class="flex justify-end items-center">
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <span class="text-yellowColor font-bold mr-1">(25)</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-service card">
+          <div class="flex justify-between items-center">
+            <div class="content-Market w-[55%]">
+              <a href=""
+                ><h3
+                  class="text-brownTextColor font-lalezar mx-auto text-xl pb-3.5 mb-5 w-fit border-b border-brownTextColor"
+                >
+                  منتج 1
+                </h3></a
+              >
+              <p
+                class="line-clamp-2 font-arial mb-5 text-lightBrownTextColor text-base"
+              >
+                لا يمكن إنشاء أي شيء إلا بوجود منتج كهدا لدلك لا تضيعوا الفرص
+              </p>
+            </div>
+            <div class="w-2/5 h-24 rounded-lg shadow-xl overflow-hidden">
+              <img src="../../public/product.jpg" alt="" />
+            </div>
+          </div>
+          <div
+            class="flex justify-between items-center border-t border-brownTextColor"
+          >
+            <div
+              class="flex justify-start items-center w-2/4 border-l py-1.5 border-brownTextColor gap-2"
+            >
+            <p
+                  class="font-arialRounded font-bold text-lightBrownTextColor text-sm"
+                >
+                  3000 ريال يمني
+                </p>
+            </div>
+            <div class="flex justify-end items-center">
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <span class="text-yellowColor font-bold mr-1">(25)</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-service card">
+          <div class="flex justify-between items-center">
+            <div class="content-Market w-[55%]">
+              <a href=""
+                ><h3
+                  class="text-brownTextColor font-lalezar mx-auto text-xl pb-3.5 mb-5 w-fit border-b border-brownTextColor"
+                >
+                  منتج 1
+                </h3></a
+              >
+              <p
+                class="line-clamp-2 font-arial mb-5 text-lightBrownTextColor text-base"
+              >
+                لا يمكن إنشاء أي شيء إلا بوجود منتج كهدا لدلك لا تضيعوا الفرص
+              </p>
+            </div>
+            <div class="w-2/5 h-24 rounded-lg shadow-xl overflow-hidden">
+              <img src="../../public/product.jpg" alt="" />
+            </div>
+          </div>
+          <div
+            class="flex justify-between items-center border-t border-brownTextColor"
+          >
+            <div
+              class="flex justify-start items-center w-2/4 border-l py-1.5 border-brownTextColor gap-2"
+            >
+            <p
+                  class="font-arialRounded font-bold text-lightBrownTextColor text-sm"
+                >
+                  3000 ريال يمني
+                </p>
+            </div>
+            <div class="flex justify-end items-center">
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-yellowColor"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <i class="fa-solid fa-star text-mediumBrown"></i>
+                <span class="text-yellowColor font-bold mr-1">(25)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="text-base leading-relaxed py-16 bg-brownTextColor">
+      <div class="contain">
+        <div class="flex items-center justify-center my-4">
+          <div class="flex-grow h-px bg-darkPeige mx-10"></div>
+          <h3 class="text-xl font-lalezar text-darkPeige">روابط</h3>
+          <div class="flex-grow h-px bg-darkPeige mx-10"></div>
+        </div>
+        <div class="grid grid-cols-3 gap-5 text-base text-lightPeige py-4">
+          <a
+            href=""
+            class="text-center hover:text-darkRed active:text-darkRed mx-auto w-fit"
+            >الرئيسية</a
+          >
+          <a
+            href=""
+            class="text-center hover:text-darkRed active:text-darkRed mx-auto w-fit"
+            >المنتجات</a
+          >
+          <a
+            href=""
+            class="text-center hover:text-darkRed active:text-darkRed mx-auto w-fit"
+            >تواصل معنا</a
+          >
+          <a
+            href=""
+            class="text-center hover:text-darkRed active:text-darkRed mx-auto w-fit"
+            >عروض</a
+          >
+          <a
+            href=""
+            class="text-center hover:text-darkRed active:text-darkRed mx-auto w-fit"
+            >من نحن</a
+          >
+          <a
+            href=""
+            class="text-center hover:text-darkRed active:text-darkRed mx-auto w-fit"
+            >الخدمات</a
+          >
+        </div>
+
+        <div class="flex items-center justify-center my-8">
+          <div class="flex-grow h-px bg-darkPeige mx-10"></div>
+          <h3 class="text-xl text-darkPeige font-lalezar">تواصل عبر</h3>
+          <div class="flex-grow h-px bg-darkPeige mx-10"></div>
+        </div>
+        <div class="py-4 text-lightPeige justify-center mx-40 flex">
+          +967777654456
+        </div>
+
+        <div class="flex items-center justify-center my-8">
+          <div class="flex-grow h-px bg-darkPeige mx-10"></div>
+          <h3 class="text-xl text-darkPeige font-lalezar">تابعونا عبر</h3>
+          <div class="flex-grow h-px bg-darkPeige mx-10"></div>
+        </div>
+
+        <div class="flex-row flex justify-center items-center gap-5 m-8">
+          <!-- واتس اب -->
+          <a
+            href="https://wa.me/967777654456"
+            target="_blank"
+            class="w-16 h-16 flex items-center justify-center rounded-full bg-[#25D366] hover:bg-[#128C7E] text-white text-3xl"
+          >
+            <i class="fab fa-whatsapp"></i>
+          </a>
+
+          <!-- فيسبوك -->
+          <a
+            href="https://www.facebook.com/yourpage"
+            target="_blank"
+            class="w-16 h-16 flex items-center justify-center rounded-full bg-[#3b5998] hover:bg-[#2d4373] text-white text-3xl"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <!-- انستغرام -->
+          <a
+            href="https://www.instagram.com/yourpage"
+            target="_blank"
+            class="w-16 h-16 flex items-center justify-center rounded-full bg-[#E1306C] hover:bg-[#C13584] text-white text-3xl"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+
+        <div class="pb-10 lg:pb-0">
+          <p
+            class="mt-10 text-darkPeige text-center flex justify-center font-arialRounded font-bold text-lg"
+          >
+            تصميم الموقع بواسطة فتيات الابداع @2025
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav
+      class="fixed bottom-0 w-full h-20 flex justify-between items-center border-t-2 border-primary rounded-t-3xl shadow-2xl px-6 bg-gradient-to-t from-[#EED891] via-[#EED891] to-[#FFFFFF] lg:hidden"
+    >
+      <!-- الأيقونات اليمنى -->
+      <div class="flex justify-around w-2/5">
+        <a
+          href="../user/home.html"
+          class="flex flex-col items-center text-xs font-bold text-darkRed hover:text-darkRed active:text-darkRed transition"
+        >
+          <i class="fas fa-home text-2xl mb-1"></i>
+          الرئيسية
+        </a>
+
+        <a
+          href=""
+          class="flex flex-col items-center text-xs font-bold text-lightBrownTextColor hover:text-darkRed active:text-darkRed transition"
+        >
+          <i class="fas fa-store text-2xl mb-1"></i>
+          المحلات
+        </a>
+      </div>
+
+      <!-- زر الإضافة في المنتصف -->
+      <div class="relative w-16 h-16">
+        <button
+          id="mainBtn"
+          class="absolute left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 bg-darkRed rounded-full flex items-center justify-center text-white shadow-xl hover:scale-105 hover:bg-[#EED891] active:bg-lightext-lightBrownTextColor transition-all duration-300 z-50"
+        >
+          <i id="mainIcon" class="fas fa-plus text-2xl"></i>
+        </button>
+
+        <!-- الزر اليمنى -->
+        <div
+          id="rightBtn"
+          class="absolute top-1/2 left-1/2 transform -translate-y-1/2 -translate-x-1/2 opacity-0 transition-all duration-300 flex flex-col items-center"
+        >
+          <button
+            class="w-12 h-12 bg-darkRed rounded-full flex items-center justify-center text-white shadow-md hover:scale-105 transition-all duration-300"
+          >
+            <i class="fas fa-plus text-2xl"></i>
+          </button>
+          <span class="text-[10px] font-bold text-[#463E23]">إضافة محل</span>
+        </div>
+
+        <!-- الزر اليسرى -->
+        <div
+          id="leftBtn"
+          class="absolute top-1/2 left-1/2 transform -translate-y-1/2 -translate-x-1/2 opacity-0 transition-all duration-300 flex flex-col items-center"
+        >
+          <button
+            class="w-12 h-12 bg-darkRed rounded-full flex items-center justify-center text-white shadow-md hover:scale-105 transition-all duration-300"
+          >
+            <i class="fas fa-plus text-2xl"></i>
+          </button>
+          <span class="text-[10px] font-bold text-[#463E23]">تسجيل كمهني</span>
+        </div>
+      </div>
+
+      <!-- الأيقونات اليسرى -->
+      <div class="flex justify-around w-2/5">
+        <a
+          href=""
+          class="flex flex-col items-center text-xs font-bold text-lightBrownTextColor hover:text-darkRed active:text-darkRed transition"
+        >
+          <i class="fas fa-users text-2xl mb-1"></i>
+          المهنيين
+        </a>
+
+        <a
+          href=""
+          class="flex flex-col items-center text-xs font-bold text-lightBrownTextColor hover:text-darkRed active:text-darkRed transition"
+        >
+          <i class="fas fa-user text-2xl mb-1"></i>
+          تسجيل
+        </a>
+      </div>
+    </nav>        
+    
+  </body>
+  <script src="../../css/fontawesome/all.min.js"></script>
+  <script src="../../js/main.js"></script>
+    <script src="../../../dist/js/gsap/gsap.min.js"></script>
+    <script src="../../../dist/js/gsap/scrollTrigger.min.js"></script>
+    <script src="../../../dist/js/gsap/ScrollToPlugin.min.js"></script>
+    <script type="module" src="../../js/animation.js"></script>  
+</html>

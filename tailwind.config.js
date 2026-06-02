@@ -12,6 +12,8 @@ module.exports = {
         backColor: '#DED8C6',
         brownTextColor: '#463E23',
         lightBrownTextColor: '#ACACAC',
+        yellowColor: '#FFD858',
+        mediumBrown: '#D9D9D9',
       },
       fontFamily: {
         lalezar : ['Lalezar' , 'sans-serif'],

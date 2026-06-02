@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/fontawesome/all.min.css" />
+    <link href="../../../dist/css/output.css" rel="stylesheet" />
+    <link href="../../css/custom.css" rel="stylesheet" />
+    <title>تسجيل الدخول</title>
+  </head>
+  <body class="bg-lightPeige flex justify-center items-center min-h-screen">
+    <div class="min-h-screen md:min-h-14 w-full md:max-w-[400px]">
+      <div
+        class="h-screen md:h-auto bg-white rounded-none md:rounded-2xl p-8 flex justify-center items-center text-center shadow-2xl login-form"
+      >
+        <div class="w-full">
+          <i class="fa-solid fa-user text-darkPeige text-[64px] mb-3"></i>
+          <h2 class="main-title font-lalezar text-2xl mb-5 text-brownTextColor">
+            تسجيل الدخول
+          </h2>
+
+          <form class="mb-3 text-right">
+            <div class="mb-3">
+              <label class="label-text"
+                >رقم الهاتف</label
+              >
+              <div
+                class="w-full h-full relative flex justify-between items-center"
+              >
+                <input
+                  type="tel"
+                  class="form-input input"
+                  placeholder="ادخل رقم هاتفك"
+                />
+                <i
+                  class="fa-solid fa-phone absolute left-[5%] text-left text-lightBrownTextColor"
+                ></i>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="label-text"
+                >كلمة المرور</label
+              >
+              <div
+                class="w-full h-full relative flex justify-between items-center"
+              >
+                <input
+                  type="password"
+                  class="form-input input"
+                  placeholder="ادخل كلمة المرور"
+                />
+                <i
+                  class="fa-solid fa-lock absolute left-[5%] text-left text-lightBrownTextColor"
+                ></i>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-paddingLarge w-full mt-2">
+              تسجيل الدخول
+            </button>
+          </form>
+
+          <div class="mb-5">
+            <a href="forgetPassword.html" class="font-lalezar text-darkRed"
+              >نسيت كلمة المرور</a
+            >
+          </div>
+
+          <div class="pt-5 border-t border-lightBrownTextColor">
+            <p class="text-lightBrownTextColor text-sm">
+              ليس لديك حساب مسبقا<br />
+              <a
+                href="signup.html"
+                class="text-darkRed font-lalezar text-lg block mt-3"
+                >إنشاء حساب</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../../css/fontawesome/all.min.js"></script>
+    <script src="../../js/main.js"></script>
+    <script src="../../../dist/js/gsap/gsap.min.js"></script>
+    <script src="../../../dist/js/gsap/scrollTrigger.min.js"></script>
+    <script src="../../../dist/js/gsap/ScrollToPlugin.min.js"></script>
+    <script type="module" src="../../js/animation.js"></script>      
+  </body>
+</html>

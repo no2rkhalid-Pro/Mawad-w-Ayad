@@ -9,3 +9,80 @@
 @tailwind utilities;
 
 /* code css here*/
+
+.link {
+  @apply font-lalezar text-base text-lightBrownTextColor hover:text-darkRed transition-all duration-300 
+}
+.contain {
+  @apply container px-6 sm:px-12 lg:px-8 xl:px-20  mx-auto
+}
+.card-service:hover h3,
+.card-service:hover p {
+  @apply text-lightPeige 
+}
+.card-service:hover .name a::before {
+  @apply bg-lightPeige w-full duration-1000
+}
+.card-service:hover .location {
+  @apply text-lightPeige
+}
+.card-service:hover h3 {
+  @apply border-lightPeige
+}
+.card-service:hover button {
+  @apply bg-darkRed border border-lightPeige text-lightPeige
+}
+.card-service:hover div {
+  @apply border-lightPeige
+}
+.card {
+  @apply w-11/12 md:w-[48%] lg:w-[30%] rounded-lg p-7 shadow-2xl bg-white hover:bg-darkRed hover:transition-all hover:-translate-y-5 hover:duration-300 duration-500 mb-8 
+} 
+.btn {
+  @apply font-lalezar text-base py-2 px-3 bg-darkRed rounded-md text-lightPeige shadow-lg 
+}
+.btn-secondary {
+  @apply  font-lalezar text-base py-2 bg-white rounded-md text-darkRed border border-darkRed hover:bg-darkRed hover:text-lightPeige duration-300
+}
+.btn-paddingLarge {
+  @apply px-5
+}
+.btn-paddingSmall {
+  @apply px-3
+}
+.subLink {
+  @apply font-lalezar text-base sm:text-xl w-fit pb-0.5 border-b-2
+}
+.active-link {
+  @apply text-darkRed  border-darkRed
+}
+.unactive-link {
+  @apply text-brownTextColor border-brownTextColor
+}
+.subLink:hover {
+  @apply border-darkRed text-darkRed duration-100
+}
+.shop-footer:last-of-type {
+  @apply mb-0
+}
+.form-input {
+   transition:all 0.3s ease
+}
+.form-input:focus {
+      box-shadow: 0 0 0 3px rgba(238, 216, 145, 0.2);
+}
+.label-text {
+  @apply mb-2 block text-brownTextColor font-arialRounded
+}
+.input {
+  @apply text-right placeholder:text-lightBrownTextColor placeholder:font-arial w-full border border-[#D1D5DB] py-2 px-4 rounded-lg outline-none focus:border-darkPeige
+}
+.filter-button:hover svg {
+  @apply text-lightPeige
+}
+.small-card:hover div  p {
+  @apply  text-lightPeige
+}
+.small-card:hover div  p::before {
+  @apply  bg-lightPeige w-full 
+}

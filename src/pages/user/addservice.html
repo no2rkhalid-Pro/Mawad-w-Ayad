@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/fontawesome/all.min.css" />
+    <link href="../../../dist/css/output.css" rel="stylesheet" />
+    <link href="../../css/custom.css" rel="stylesheet" />    
+    <title>رفع الخدمة</title>
+</head>
+<body class="bg-lightPeige flex justify-center items-center py-5 min-h-screen">
+    <div class="w-full max-w-[500px]">
+        <div class="bg-white p-8 rounded-lg shadow-2xl">
+            <!-- العنوان -->
+            <h2 class="font-lalezar w-fit mx-auto text-brownTextColor text-2xl mb-6 text-center pb-2 border-b border-brownTextColor">رفع الخدمة</h2>
+
+            <!-- نموذج رفع الخدمة -->
+            <form class="service-form">
+                <div class="mb-5 text-right">
+                    <label class="label-text">عنوان الخدمة</label>
+                    <input type="text" class="input form-input" placeholder="ادخل عنوان للخدمة">
+                </div>
+
+                <div class="mb-5 text-right">
+                    <label class="label-text">المهنة المطلوبة</label>
+                    <select class="form-input input">
+                        <option value="">اختر المهنة المناسبة للخدمة</option>
+                        <option value="electrician">كهربائي</option>
+                        <option value="plumber">سباك</option>
+                        <option value="painter">نقاش</option>
+                        <option value="cleaner">عامل نظافة</option>
+                    </select>
+                </div>
+
+                <div class="mb-5 text-right">
+                    <label class="label-text">مكان العمل</label>
+                    <select class="form-input input">
+                        <option value="">اختر الموقع الذي سيتم تنفيذ الخدمة فيه</option>
+                        <option value="home">في المنزل</option>
+                        <option value="office">في المكتب</option>
+                        <option value="other">موقع آخر</option>
+                    </select>
+                </div>
+
+                <div class="mb-5 text-right">
+                    <label class="label-text">إضافة وصف</label>
+                    <textarea class="form-input input" placeholder="ادخل وصف للخدمة المطلوبة" rows="4"></textarea>
+                </div>
+
+                <!-- أزرار الإجراء -->
+                <div class="flex justify-between items-center gap-3 flex-col sm:flex-row">
+                    <button type="submit" class="btn btn-paddingLarge w-full sm:w-2/4">تعديل</button>
+                    <button type="button" class="btn-secondary btn-paddingLarge w-full sm:w-2/4">الغاء</button>
+                </div>
+            </form>
+        </div>
+        
+    </div>
+</body>
+</html>
